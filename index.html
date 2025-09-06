@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Construction Landing Page</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@100;@200;@300;@400;500;600;700&family=Lato:wght@100;@200;@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              kanit: ["Kanit", "sans-serif"],
+              lato: ["Lato", "sans-serif"],
+            },
+            colors: {
+              brandBlue: "#00215B",
+              brandGold: "#C3921C",
+              brandGray: "#EBECEE",
+              brandBorder: "#D8D8D8",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Kanit", sans-serif;
+      }
+      /* Smooth background fade */
+      .hero-bg {
+        background-size: cover;
+        background-position: center;
+        transition: background-image 1s ease-in-out;
+      }
+      .half-bg {
+        background: linear-gradient(to right, #c3921c 40%, #00215b 40%);
+      }
+
+      @media screen and (max-width: 768px) {
+        .half-bg {
+          background: linear-gradient(to bottom, #c3921c 44%, #00215b 44%);
+        }
+      }
+      .image-overlay {
+        background: linear-gradient(
+          45deg,
+          rgba(59, 130, 246, 0.8),
+          rgba(37, 99, 235, 0.8)
+        );
+      }
+      .modal-backdrop {
+        backdrop-filter: blur(1px);
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+    </style>
+  </head>
+  <body class="font-lato text-black">
+    <!-- Top Nav (Social Media Links) -->
+    <div class="bg-white border-b border-brandBorder">
+      <div
+        class="max-w-7xl mx-auto flex justify-end space-x-4 py-2 pr-6 text-brandBlue"
+      >
+        <!-- SVG Icons instead of FontAwesome -->
+        <a href="#" aria-label="Twitter">
+          <svg
+            class="w-5 h-5 hover:fill-brandGold"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M23 3a10.9 10.9 0 01-3.14 1.53A4.48 4.48 0 0022.4.36a9.09 9.09 0 01-2.88 1.1A4.52 4.52 0 0016.11 0c-2.63 0-4.63 2.28-4.03 4.86A12.94 12.94 0 013 1.64a4.48 4.48 0 001.39 6A4.52 4.52 0 012 6.47v.05c0 2.2 1.56 4.03 3.67 4.44a4.52 4.52 0 01-2.05.08 4.52 4.52 0 004.21 3.13A9.05 9.05 0 012 19.54a12.77 12.77 0 006.92 2.03c8.3 0 12.84-7.32 12.55-13.89A9.18 9.18 0 0023 3z"
+            />
+          </svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg
+            class="w-5 h-5 hover:fill-brandGold"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M22 12a10 10 0 10-11.5 9.95v-7.05h-2.5V12h2.5V9.8c0-2.46 1.47-3.82 3.72-3.82 1.08 0 2.22.2 2.22.2v2.44h-1.25c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.9h-2.33v7.05A10 10 0 0022 12z"
+            />
+          </svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg
+            class="w-5 h-5 hover:fill-brandGold"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.77 0 5-2.24 5-5V5c0-2.76-2.23-5-5-5zM8.34 19.34h-3v-10h3v10zM6.84 8.27c-.96 0-1.73-.79-1.73-1.75s.77-1.74 1.73-1.74c.95 0 1.73.78 1.73 1.74s-.78 1.75-1.73 1.75zM20.34 19.34h-3v-5.4c0-1.29-.02-2.96-1.8-2.96-1.81 0-2.09 1.41-2.09 2.87v5.49h-3v-10h2.88v1.36h.04c.4-.75 1.38-1.54 2.85-1.54 3.05 0 3.62 2.01 3.62 4.62v5.56z"
+            />
+          </svg>
+        </a>
+        <a href="#" aria-label="YouTube">
+          <svg
+            class="w-5 h-5 hover:fill-brandGold"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M23.5 6.18a2.87 2.87 0 00-2.02-2.03C19.6 3.5 12 3.5 12 3.5s-7.6 0-9.48.65a2.87 2.87 0 00-2.02 2.03A30.19 30.19 0 000 12a30.19 30.19 0 00.5 5.82 2.87 2.87 0 002.02 2.03C4.4 20.5 12 20.5 12 20.5s7.6 0 9.48-.65a2.87 2.87 0 002.02-2.03A30.19 30.19 0 0024 12a30.19 30.19 0 00-.5-5.82zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="bg-white">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between py-2 px-6"
+      >
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+          <img src="/assets/images/logo.svg" alt="Logo" class="size-18" />
+        </div>
+
+        <!-- Nav Links -->
+        <ul
+          class="hidden md:flex font-kanit font-light space-x-8 text-brandBlue font-medium"
+        >
+          <li><a href="#" class="hover:text-brandGold">Home</a></li>
+          <li><a href="#" class="hover:text-brandGold">Services</a></li>
+          <li><a href="#" class="hover:text-brandGold">About</a></li>
+          <li><a href="#" class="hover:text-brandGold">Contacts</a></li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden text-brandBlue text-2xl">
+          ☰
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden flex-col font-kanit font-thin space-y-4 px-6 pb-4 text-brandBlue font-medium md:hidden"
+      >
+        <a href="#" class="hover:text-brandGold">Home</a>
+        <a href="#" class="hover:text-brandGold">Services</a>
+        <a href="#" class="hover:text-brandGold">About</a>
+        <a href="#" class="hover:text-brandGold">Contacts</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="hero"
+      class="hero-bg h-[50vh] md:h-screen flex items-center bg-brandBlue"
+    >
+      <div class="max-w-7xl mx-auto px-6 w-full text-white">
+        <h1 class="text-4xl md:text-6xl font-semibold font-kanit mb-4">
+          Construction solution <br />
+          <span class="font-light">for everyone</span>
+        </h1>
+        <p class="max-w-xl text-brandGray mb-6">
+          In id enim odio. Nunc aliquet diam tortor, at venenatis urna sagittis
+          non. Suspendisse sodales nulla sit amet sem condimentum, ac euismod
+          nibh elementum. Praesent eu urna at sem sodales venenatis. Mauris
+          efficitur dapibus enim in posuere.
+        </p>
+        <a
+          href="#"
+          class="bg-brandGold hover:bg-yellow-600 text-white font-thin px-10 py-4 shadow-lg transition"
+        >
+          Learn more →
+        </a>
+      </div>
+    </section>
+
+    <section
+      class="flex flex-wrap flex-row max-w-7xl items-center justify-center mx-auto px-6 mb-10 mt-6 md:-mt-28"
+    >
+      <!-- Completed Projects -->
+      <div
+        class="bg-brandBlue text-white flex flex-col items-center justify-center p-4 md:p-10"
+      >
+        <h2 class="text-2xl md:text-4xl font-bold counter" data-target="147">
+          0
+        </h2>
+        <p class="mt-2 text-lg">Completed Projects</p>
+      </div>
+
+      <!-- Years of Experience -->
+      <div
+        class="bg-brandGold text-white flex flex-col items-center justify-center p-4 md:p-10"
+      >
+        <h2 class="text-2xl md:text-4xl font-bold counter" data-target="25">
+          0
+        </h2>
+        <p class="mt-2 text-lg">Years of Experience</p>
+      </div>
+
+      <!-- Services -->
+      <div
+        class="mt-2 md:mt-0 bg-white p-10 flex flex-col gap-4 shadow-2xl border-l-4 md:border-t-4 md:border-l-0 border-blue-600 max-w-md"
+      >
+        <h2 class="text-brandBlue text-2xl font-semibold font-kanit">
+          We Construct and Manage Places and Infrastructures
+        </h2>
+        <!-- Service 1 -->
+        <div class="flex items-start gap-4">
+          <div class="text-red-600 text-3xl">⚙️</div>
+          <div>
+            <h3 class="font-bold text-blue-900">General Contract</h3>
+            <p class="text-gray-600 text-sm">
+              Quisque condimentum erat ac orci blandit, in sollicitudin tellus
+              vestibulum
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="flex items-start gap-4">
+          <div class="text-red-600 text-3xl">📐</div>
+          <div>
+            <h3 class="font-bold text-blue-900">Project Planning</h3>
+            <p class="text-gray-600 text-sm">
+              Nullam commodo tincidunt nisl, nec vehicula dui interdum nec
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="flex items-start gap-4">
+          <div class="text-red-600 text-3xl">🛠️</div>
+          <div>
+            <h3 class="font-bold text-blue-900">Refurbishment</h3>
+            <p class="text-gray-600 text-sm">
+              Sed vitae aliquet ipsum, ut ornare lectus. Proin sed sem risus.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="about-us"
+      class="max-w-7xl px-6 mx-auto gap-16 flex flex-col md:flex-row items-center my-24"
+    >
+      <div class="space-y-2 flex-[1.3]">
+        <h1 class="text-2xl md:text-4xl font-semibold font-kanit mb-4">
+          About Us
+        </h1>
+        <p>
+          At LEITARIA FLOR DO TERREIRINHO, we build more than structures—we
+          build trust, quality, and lasting relationships. With years of
+          experience in residential, commercial, and industrial construction,
+          our dedicated team ensures every project is delivered on time, within
+          budget, and to the highest standards.<br />
+          We combine innovation, skilled craftsmanship, and sustainable
+          practices to create safe, functional, and visually striking spaces.
+          From planning and design to construction and maintenance, we bring
+          your vision to life. LEITARIA FLOR DO TERREIRINHO—building the future,
+          one project at a time.
+        </p>
+      </div>
+      <div class="flex-1 w-full">
+        <video
+          src="/assets/videos/demo.mp4"
+          autoplay
+          muted
+          class="w-full max-w-[500px] h-[600px] object-cover rounded-lg"
+        ></video>
+      </div>
+    </section>
+
+    <section class="w-full max-w-7xl mx-auto px-6 my-10">
+      <!-- Header -->
+      <div class="text-center mb-12">
+        <p
+          class="text-red-500 text-sm font-semibold uppercase tracking-wide mb-2"
+        >
+          OUR WORKS
+        </p>
+        <h1 class="text-2xl md:text-4xl font-kanit font-bold text-gray-800">
+          Our Special Projects
+        </h1>
+      </div>
+
+      <!-- Image Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Image 1 -->
+        <div
+          class="relative group cursor-pointer overflow-hidden col-span-1 lg:col-span-1 lg:row-span-2"
+        >
+          <img
+            src="assets/images/projects/project-1.png"
+            alt="Construction Site with Crane"
+            class="w-full h-96 lg:h-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 image-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+          >
+            <div
+              class="text-center text-white flex flex-col items-center flex flex-col items-center"
+            >
+              <p class="text-sm uppercase tracking-wider mb-2">COMMERCIAL</p>
+              <h3 class="text-2xl font-bold mb-4">Benoit Architecture</h3>
+              <div
+                class="w-8 h-8 border-2 border-white rounded flex items-center justify-center bg-white"
+              >
+                <span class="text-lg text-black">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="relative group cursor-pointer overflow-hidden">
+          <img
+            src="assets/images/projects/project-2.png"
+            alt="Tower Crane at Sunset"
+            class="w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 image-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+          >
+            <div class="text-center text-white flex flex-col items-center">
+              <p class="text-sm uppercase tracking-wider mb-2">COMMERCIAL</p>
+              <h3 class="text-2xl font-bold mb-4">Benoit Architecture</h3>
+              <div
+                class="w-8 h-8 border-2 border-white rounded flex items-center justify-center bg-white"
+              >
+                <span class="text-lg text-black">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="relative group cursor-pointer overflow-hidden">
+          <img
+            src="assets/images/projects/project-3.png"
+            alt="Architectural Tools"
+            class="w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 image-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+          >
+            <div class="text-center text-white flex flex-col items-center">
+              <p class="text-sm uppercase tracking-wider mb-2">COMMERCIAL</p>
+              <h3 class="text-2xl font-bold mb-4">Benoit Architecture</h3>
+              <div
+                class="w-8 h-8 border-2 border-white rounded flex items-center justify-center bg-white"
+              >
+                <span class="text-lg text-black">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="relative group cursor-pointer overflow-hidden">
+          <img
+            src="assets/images/projects/project-4.png"
+            alt="Urban Development"
+            class="w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 image-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+          >
+            <div class="text-center text-white flex flex-col items-center">
+              <p class="text-sm uppercase tracking-wider mb-2">COMMERCIAL</p>
+              <h3 class="text-2xl font-bold mb-4">Benoit Architecture</h3>
+              <div
+                class="w-8 h-8 border-2 border-white rounded flex items-center justify-center bg-white"
+              >
+                <span class="text-lg text-black">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Image 5 -->
+        <div class="relative group cursor-pointer overflow-hidden">
+          <img
+            src="assets/images/projects/project-5.png"
+            alt="Urban Development"
+            class="w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+          <div
+            class="absolute inset-0 image-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center"
+          >
+            <div class="text-center text-white flex flex-col items-center">
+              <p class="text-sm uppercase tracking-wider mb-2">COMMERCIAL</p>
+              <h3 class="text-2xl font-bold mb-4">Benoit Architecture</h3>
+              <div
+                class="w-8 h-8 border-2 border-white rounded flex items-center justify-center bg-white"
+              >
+                <span class="text-lg text-black">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div
+        id="imageModal"
+        class="fixed inset-0 modal-backdrop z-50 hidden flex items-center justify-center p-4"
+      >
+        <div
+          class="relative max-w-4xl max-h-full bg-white rounded-lg shadow-2xl overflow-hidden"
+        >
+          <!-- Close Button -->
+          <button
+            id="closeModal"
+            class="fixed top-4 right-4 z-10 bg-black bg-opacity-50 hover:bg-opacity-70 text-white rounded-full p-2 transition-colors duration-200"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              ></path>
+            </svg>
+          </button>
+
+          <!-- Image Container -->
+          <div id="modalImageContainer" class="relative w-full h-full">
+            <!-- Fullscreen modal wrapper -->
+            <div
+              class="fixed inset-0 flex items-center justify-center bg-transparent"
+            >
+              <img
+                id="modalImage"
+                src=""
+                alt=""
+                class="w-screen h-screen object-contain"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="relative w-full my-10">
+      <!-- Background Image -->
+      <div
+        class="relative h-[70vh] md:h-[90vh] flex items-center justify-center"
+      >
+        <div class="absolute inset-0">
+          <img
+            src="assets/images/why-choose-us-bg.png"
+            alt="Background"
+            class="w-full h-full object-cover"
+          />
+          <!-- Overlay -->
+          <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative text-center text-white px-4 max-w-3xl">
+          <h2 class="font-kanit text-2xl md:text-4xl font-semibold mb-4">
+            Why Choose Us
+          </h2>
+          <p class="text-lg md:text-xl leading-relaxed font-light">
+            We deliver quality construction on time, with skilled teams,
+            innovative solutions, and a focus on safety and client satisfaction.
+          </p>
+        </div>
+      </div>
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 gap-4 md:grid-cols-3 -translate-y-1/2"
+      >
+        <div
+          class="shadow-lg p-6 flex items-center gap-4 bg-white rounded-none"
+        >
+          <div class="p-4 text-white bg-brandGold">
+            <span class="text-2xl md:text-4xl font-kanit font-semibold"
+              >01</span
+            >
+          </div>
+          <div class="flex flex-col gap-2">
+            <h2 class="text-xl text-brandBlue font-kanit font-semibold">
+              Expertise You Can Trust
+            </h2>
+            <p class="font-thin text-sm">
+              Years of experience in residential, commercial, and industrial
+              construction.
+            </p>
+          </div>
+        </div>
+        <div
+          class="shadow-lg p-6 flex items-center gap-4 bg-white rounded-none"
+        >
+          <div class="p-4 text-white bg-brandGold">
+            <span class="text-2xl md:text-4xl font-kanit font-semibold"
+              >02</span
+            >
+          </div>
+          <div class="flex flex-col gap-2">
+            <h2 class="text-xl text-brandBlue font-kanit font-semibold">
+              Quality Craftsmanship
+            </h2>
+            <p class="font-thin text-sm">
+              Attention to detail and superior materials ensure durable, safe,
+              and beautiful structures.
+            </p>
+          </div>
+        </div>
+        <div
+          class="shadow-lg p-6 flex items-center gap-4 bg-white rounded-none"
+        >
+          <div class="p-4 text-white bg-brandGold">
+            <span class="text-2xl md:text-4xl font-kanit font-semibold"
+              >03</span
+            >
+          </div>
+          <div class="flex flex-col gap-2">
+            <h2 class="text-xl text-brandBlue font-kanit font-semibold">
+              On-Time Delivery
+            </h2>
+            <p class="font-thin text-sm">
+              We value your time and complete every project within schedule.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="testimonial"
+      class="my-10 w-full max-w-7xl mx-auto px-6 -mt-40 md:-mt-20 lg:-mt-14"
+    >
+      <!-- Header -->
+      <div class="text-center mb-12">
+        <p
+          class="text-red-500 text-sm font-semibold tracking-wider uppercase font-kanit mb-2"
+        >
+          TESTIMONIALS
+        </p>
+        <h2 class="text-2xl md:text-4xl font-bold text-gray-900">
+          Our Clients Say
+        </h2>
+      </div>
+
+      <!-- Testimonial Carousel -->
+      <div class="relative overflow-hidden">
+        <div
+          id="testimonialCarousel"
+          class="flex transition-transform duration-500 ease-in-out"
+        >
+          <!-- Testimonial 1 -->
+          <div
+            class="w-full flex-shrink-0 flex flex-col md:flex-row items-center"
+          >
+            <div class="md:w-2/5 p-8 md:p-12">
+              <img
+                src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=50"
+                alt="Client"
+                class="w-full object-cover rounded-none"
+              />
+            </div>
+            <div class="md:w-3/5 p-8 md:p-12">
+              <div
+                class="w-14 h-14 bg-brandGold rounded-lg flex items-center justify-center mb-6"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14,17H17L19,13V7H13V13H16M6,17H9L11,13V7H5V13H8L6,17Z"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                Suspendisse tortor enim, varius et porttitor sit amet, posuere
+                vitae massa. Proin ac quam eu erat semper sagittis in vitae
+                elit. Nam neque erat, semper vel ultrices in, finibus eu magna.
+                Pellentesque habitant morbi tristique
+              </p>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">Katy Grey</h3>
+                <p class="text-brandGold font-medium">CEO Grey Industries</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div
+            class="w-full flex-shrink-0 flex flex-col md:flex-row items-center"
+          >
+            <div class="md:w-2/5 p-8 md:p-12">
+              <img
+                src="https://images.unsplash.com/photo-1623517006691-00db997b4c58?q=50"
+                alt="Client"
+                class="w-full object-cover rounded-none"
+              />
+            </div>
+            <div class="md:w-2/5 p-8 md:p-12">
+              <div
+                class="w-14 h-14 bg-brandGold rounded-lg flex items-center justify-center mb-6"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14,17H17L19,13V7H13V13H16M6,17H9L11,13V7H5V13H8L6,17Z"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+              </p>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">
+                  Sarah Johnson
+                </h3>
+                <p class="text-brandGold font-medium">
+                  Marketing Director TechCorp
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div
+            class="w-full flex-shrink-0 flex flex-col md:flex-row items-center"
+          >
+            <div class="md:w-2/5 p-8 md:p-12">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face"
+                alt="Client"
+                class="w-full object-cover rounded-none"
+              />
+            </div>
+            <div class="md:w-3/5 p-8 md:p-12">
+              <div
+                class="w-14 h-14 bg-brandGold rounded-lg flex items-center justify-center mb-6"
+              >
+                <svg
+                  class="w-8 h-8 text-white"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14,17H17L19,13V7H13V13H16M6,17H9L11,13V7H5V13H8L6,17Z"
+                  />
+                </svg>
+              </div>
+              <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+                cupidatat non proident, sunt in culpa qui officia deserunt
+                mollit anim id est laborum.
+              </p>
+              <div>
+                <h3 class="text-xl font-bold text-gray-900 mb-1">
+                  Michael Chen
+                </h3>
+                <p class="text-brandGold font-medium">CTO Innovation Labs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Dots -->
+        <div class="flex justify-center space-x-2 pb-8">
+          <button
+            onclick="goToSlide(0)"
+            class="carousel-dot w-3 h-3 rounded-full bg-brandBlue transition-opacity duration-300"
+          ></button>
+          <button
+            onclick="goToSlide(1)"
+            class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-opacity duration-300"
+          ></button>
+          <button
+            onclick="goToSlide(2)"
+            class="carousel-dot w-3 h-3 rounded-full bg-gray-300 transition-opacity duration-300"
+          ></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="flex items-center w-full">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99579.51837522529!2d-9.31562844952565!3d38.74397592848477!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19331a61e4f33b%3A0x400ebbde49036d0!2sLisbon%2C%20Portugal!5e0!3m2!1sen!2snp!4v1757092992460!5m2!1sen!2snp"
+        height="450"
+        width="100%"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+    <section
+      class="flex flex-col md:flex-row max-w-7xl gap-6 items-start md:items-end justify-center mx-auto px-6 my-6 md:-mt-12"
+    >
+      <!-- Contact -->
+      <div
+        class="bg-white p-10 flex flex-col gap-4 shadow-2xl border-t-4 border-brandGold max-w-sm"
+      >
+        <h2 class="text-xs font-kanit">COMPANY ADDRESS</h2>
+        <h2 class="text-brandBlue text-2xl font-semibold font-kanit">
+          Themeforest, Envato HQ 24 Fifth st., Los Angeles, USA
+        </h2>
+      </div>
+      <div class="flex flex-row gap-4 items-center justify-center px-4">
+        <div class="p-2 bg-brandGold text-white">
+          <svg
+            width="42"
+            height="42"
+            viewBox="0 0 42 42"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M35.6989 25.7565L40.9203 30.9777C42.3599 32.4172 42.3599 34.7594 40.9203 36.1989L39.0216 38.0975C33.8178 43.301 25.3961 43.3006 20.1928 38.0975L3.89316 21.79C-1.29776 16.5993 -1.29776 8.15309 3.89341 2.96223L5.79596 1.07625C7.23165 -0.359379 9.57399 -0.359379 11.0135 1.08002L16.2336 6.28343C17.6882 7.73785 17.6682 10.0729 16.235 11.506L13.8616 13.8792C12.7683 14.9724 12.7685 16.7416 13.8616 17.8347L24.1488 28.1302C25.239 29.22 27.0135 29.2203 28.1041 28.1298L30.4775 25.7565C31.9169 24.3171 34.2594 24.3171 35.6989 25.7565ZM9.27448 2.82171C8.7931 2.34052 8.01246 2.3406 7.53264 2.8204L6.66684 3.67861L13.6242 10.6357L14.4945 9.7655C14.9755 9.28447 14.9755 8.50607 14.4945 8.02512L9.27448 2.82171ZM21.9336 36.3573L5.63386 20.0497C1.61759 16.0336 1.39684 9.72744 4.95494 5.44762L11.8921 12.3845C10.0693 14.4508 10.1453 17.5994 12.1208 19.5748L22.4076 29.8698L22.4079 29.8701C24.3813 31.8435 27.5299 31.9244 29.5988 30.0992L36.5361 37.0362C32.2698 40.588 25.9775 40.4011 21.9336 36.3573ZM38.3097 35.3288L39.18 34.4585C39.6598 33.9788 39.6598 33.198 39.1799 32.7181L33.9585 27.4969C33.4785 27.017 32.6978 27.0171 32.2179 27.4969L31.3478 28.3671L38.3097 35.3288Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div class="flex flex-col gap-1">
+          <h2 class="text-xs font-kanit">COMPANY PHONE</h2>
+          <div>
+            <p class="text-md">+ 1 234 5678 098</p>
+            <p class="text-md">+ 1 634 7638 654</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-row gap-4 items-center justify-center px-4">
+        <div class="p-2 bg-brandBlue text-white">
+          <svg
+            width="42"
+            height="42"
+            viewBox="0 0 45 42"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 19.6875C0 8.92001 9.89692 0 22.4121 0C34.9551 0 45 8.94014 45 19.6875C45 30.4288 34.962 39.375 22.4121 39.375C19.5045 39.375 16.6874 38.8964 14.0251 37.9513C11.333 40.5344 7.71187 42 3.95508 42C2.7813 42 2.19604 40.5826 3.02291 39.7594C5.00071 37.7904 5.79779 34.9345 5.14125 32.2393C1.82312 28.7184 0 24.2744 0 19.6875ZM14.1713 35.2011C16.7636 36.2289 19.5362 36.7675 22.4121 36.7675C33.4132 36.7675 42.3809 29.0958 42.3809 19.6875C42.3809 10.2792 33.4132 2.6075 22.4121 2.6075C11.508 2.6075 2.61914 10.2792 2.61914 19.6875C2.61914 23.6982 4.28396 27.5962 7.27497 30.6633C7.42685 30.819 7.53759 31.0097 7.59718 31.2185C8.35348 33.8657 8.03593 36.6598 6.79351 39.0301C9.04843 38.4748 11.1185 37.2668 12.7109 35.5344C13.0808 35.1319 13.6622 34.9993 14.1713 35.2011Z"
+              fill="currentColor"
+            />
+            Ï
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M8 20C8 17.7944 9.7944 16 12 16C14.2056 16 16 17.7944 16 20C16 22.2056 14.2056 24 12 24C9.7944 24 8 22.2056 8 20ZM10.6667 20C10.6667 20.7352 11.2648 21.3333 12 21.3333C12.7352 21.3333 13.3333 20.7352 13.3333 20C13.3333 19.2648 12.7352 18.6667 12 18.6667C11.2648Ï 18.6667 10.6667 19.2648 10.6667 20Z"
+              fill="currentColor"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M18 20C18 17.7944 19.7944 16 22 16C24.2056 16 26 17.7944 26 20C26 22.2056 24.2056 24 22 24C19.7944 24 18 22.2056 18 20ZM20.6667 20C20.6667 20.7352 21.2648 21.3333 22 21.3333C22.7352 21.3333 23.3333 20.7352 23.3333 20C23.3333 19.2648 22.7352 18.6667 22 18.6667C21.2648 18.6667 20.6667 19.2648 20.6667 20Z"
+              fill="currentColor"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M29 20C29 17.7944 30.7944 16 33 16C35.2056 16 37 17.7944 37 20C37 22.2056 35.2056 24 33 24C30.7944 24 29 22.2056 29 20ZM31.6667 20C31.6667 20.7352 32.2648 21.3333 33 21.3333C33.7352 21.3333 34.3333 20.7352 34.3333 20C34.3333 19.2648 33.7352 18.6667 33 18.6667C32.2648 18.6667 31.6667 19.2648 31.6667 20Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+        <div class="flex flex-col gap-1">
+          <h2 class="text-xs font-kanit">COMPANY EMAILS</h2>
+          <div>
+            <p class="text-md">dustro@gmail.com</p>
+            <p class="text-md">dustro.info@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <footer class="w-full half-bg">
+      <div class="max-w-7xl mx-auto px-6">
+        
+      </div>
+    </footer> -->
+    <footer class="w-full half-bg text-white mt-20">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-24 md:gap-8">
+          <!-- Company Info Section -->
+          <div class="col-span-2 space-y-6">
+            <div class="flex items-center space-x-2">
+              <img
+                src="/assets/images/logo.svg"
+                alt="Logo"
+                class="size-32 md:size-44"
+              />
+            </div>
+
+            <div class="space-y-3">
+              <div class="text-sm font-kanti font-light opacity-90">
+                CALL US TODAY
+              </div>
+              <div class="text-2xl md:text-3xl font-kanti font-bold">
+                <a
+                  href="tel:+16347638654"
+                  class="hover:opacity-80 transition-opacity"
+                >
+                  +1634 7638 654
+                </a>
+              </div>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-10 h-10 bg-white text-brandBlue rounded-full flex items-center justify-center hover:bg-brandBlue hover:text-white transition-colors group"
+              >
+                <i
+                  class="fab fa-twitter text-lg group-hover:scale-110 transition-transform"
+                ></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-white text-brandBlue rounded-full flex items-center justify-center hover:bg-brandBlue hover:text-white transition-colors group"
+              >
+                <i
+                  class="fab fa-facebook-f text-lg group-hover:scale-110 transition-transform"
+                ></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-white text-brandBlue rounded-full flex items-center justify-center hover:bg-brandBlue hover:text-white transition-colors group"
+              >
+                <i
+                  class="fab fa-linkedin-in text-lg group-hover:scale-110 transition-transform"
+                ></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-white text-brandBlue rounded-full flex items-center justify-center hover:bg-brandBlue hover:text-white transition-colors group"
+              >
+                <i
+                  class="fab fa-youtube text-lg group-hover:scale-110 transition-transform"
+                ></i>
+              </a>
+            </div>
+
+            <div class="text-sm opacity-80 leading-relaxed">
+              <p>Fusce eu magna quis velit efficitur rhoncus.</p>
+              <p>Vivamus vehicula, neque a velit</p>
+            </div>
+          </div>
+          <div class="col-span-3 grid grid-cols-1 md:grid-cols-2 gap-8 md:px-8">
+            <!-- Services Section -->
+            <div class="space-y-6">
+              <h4 class="text-xl font-semibold">Services</h4>
+              <nav class="space-y-3 justify-start">
+                <li
+                  class="text-left block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center"
+                >
+                  Residential Construction
+                </li>
+                <li
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center"
+                >
+                  Commercial Construction
+                </li>
+                <li
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center"
+                >
+                  Industrial Construction
+                </li>
+                <li
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center"
+                >
+                  Renovation & Remodeling
+                </li>
+                <li
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center"
+                >
+                  Civil Engineering Projects
+                </li>
+              </nav>
+            </div>
+
+            <!-- Links Section -->
+            <div class="space-y-6">
+              <h4 class="text-xl font-semibold">Links</h4>
+              <nav class="space-y-3">
+                <a
+                  href="#services"
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center hover:text-brandGold"
+                >
+                  Services
+                </a>
+                <a
+                  href="#about"
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center hover:text-brandGold"
+                >
+                  About
+                </a>
+                <a
+                  href="#contact"
+                  class="block text-sm opacity-90 hover:opacity-100 hover:translate-x-2 transition-all duration-200 flex items-center hover:text-brandGold"
+                >
+                  Contact
+                </a>
+              </nav>
+            </div>
+            <!-- Bottom Copyright Section -->
+            <div class="col-span-full border-t border-white/20 pt-8">
+              <div class="text-left text-sm opacity-80">
+                © LEITARIA FLOR DO TERREIRINHO All rights reserved Copyrights
+                2020
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Mobile menu toggle
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        // Count up animation
+        const counters = document.querySelectorAll(".counter");
+        const speed = 100; // smaller = faster
+
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+
+        // Background Slideshow
+        const hero = document.getElementById("hero");
+        const images = [
+          "/assets/images/building.png",
+          "/assets/images/building.png",
+          "/assets/images/building.png",
+        ];
+        let index = 0;
+
+        function changeBackground() {
+          hero.style.backgroundImage = `linear-gradient(rgba(0,33,91,0.7), rgba(0,33,91,0.7)), url(${images[index]})`;
+          index = (index + 1) % images.length;
+        }
+        changeBackground();
+        setInterval(changeBackground, 5000); // change every 5s
+
+        counters.forEach((counter) => {
+          const animate = () => {
+            const value = +counter.getAttribute("data-target");
+            const data = +counter.innerText;
+
+            const increment = Math.ceil(value / speed);
+
+            if (data < value) {
+              counter.innerText = data + increment;
+              setTimeout(animate, 20);
+            } else {
+              counter.innerText = value;
+            }
+          };
+          animate();
+        });
+      });
+    </script>
+    <script>
+      // Modal functionality
+      const modal = document.getElementById("imageModal");
+      const modalImage = document.getElementById("modalImage");
+      const closeModal = document.getElementById("closeModal");
+      const gridItems = document.querySelectorAll(".group");
+
+      // Open modal on image click
+      gridItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          const img = item.querySelector("img");
+          const title = item.querySelector("h3");
+
+          if (img) {
+            modalImage.src = img.src;
+            modalImage.alt = img.alt;
+          }
+          modal.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        });
+      });
+
+      // Close modal
+      const closeModalFunction = () => {
+        modal.classList.add("hidden");
+        document.body.style.overflow = "auto";
+      };
+
+      closeModal.addEventListener("click", closeModalFunction);
+      // Close modal on Escape key
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeModalFunction();
+        }
+      });
+    </script>
+    <script>
+      let currentSlide = 0;
+      const totalSlides = 3;
+      const carousel = document.getElementById("testimonialCarousel");
+      const dots = document.querySelectorAll(".carousel-dot");
+
+      function updateCarousel() {
+        carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+        // Update dots
+        dots.forEach((dot, index) => {
+          if (index === currentSlide) {
+            dot.classList.remove("bg-gray-300");
+            dot.classList.add("bg-brandBlue");
+          } else {
+            dot.classList.remove("bg-brandBlue");
+            dot.classList.add("bg-gray-300");
+          }
+        });
+      }
+
+      function goToSlide(slideIndex) {
+        currentSlide = slideIndex;
+        updateCarousel();
+      }
+
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateCarousel();
+      }
+
+      // Auto-advance carousel every 5 seconds
+      setInterval(nextSlide, 5000);
+
+      // Touch/swipe support for mobile
+      let startX = 0;
+      let endX = 0;
+
+      carousel.addEventListener("touchstart", (e) => {
+        startX = e.changedTouches[0].screenX;
+      });
+
+      carousel.addEventListener("touchend", (e) => {
+        endX = e.changedTouches[0].screenX;
+        handleSwipe();
+      });
+
+      function handleSwipe() {
+        if (startX - endX > 50) {
+          // Swipe left - next slide
+          nextSlide();
+        } else if (endX - startX > 50) {
+          // Swipe right - previous slide
+          currentSlide =
+            currentSlide === 0 ? totalSlides - 1 : currentSlide - 1;
+          updateCarousel();
+        }
+      }
+    </script>
+  </body>
+</html>
