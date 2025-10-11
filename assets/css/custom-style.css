@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Kanit", sans-serif;
+}
+/* Smooth background fade */
+.hero-bg {
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+}
+.half-bg {
+  background: linear-gradient(to right, #c3921c 40%, #00215b 40%);
+}
+
+@media screen and (max-width: 768px) {
+  .half-bg {
+    background: linear-gradient(to bottom, #c3921c 44%, #00215b 44%);
+  }
+}
+.image-overlay {
+  background: linear-gradient(
+    45deg,
+    rgba(59, 130, 246, 0.8),
+    rgba(37, 99, 235, 0.8)
+  );
+}
+.modal-backdrop {
+  backdrop-filter: blur(1px);
+  background-color: rgba(0, 0, 0, 0.8);
+}

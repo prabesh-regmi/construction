@@ -3,67 +3,72 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Construction Landing Page</title>
+
+    <!-- Primary Meta Tags -->
+    <title>
+      Premier Construction & Development Services | Expert Building Solutions
+    </title>
+    <meta
+      name="title"
+      content="Premier Construction & Development Services | Expert Building Solutions"
+    />
+    <meta
+      name="description"
+      content="Leading construction company offering residential, commercial, and industrial building solutions. Specializing in sustainable development, renovation, and heritage preservation with 25+ years of excellence."
+    />
+    <meta
+      name="keywords"
+      content="construction company, building services, residential construction, commercial construction, industrial projects, renovation, heritage restoration, sustainable building, civil engineering, project management"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://leitariaflor.com/" />
+    <meta
+      property="og:title"
+      content="Premier Construction & Development Services | Expert Building Solutions"
+    />
+    <meta
+      property="og:description"
+      content="Leading construction company offering residential, commercial, and industrial building solutions. Specializing in sustainable development, renovation, and heritage preservation."
+    />
+    <meta property="og:image" content="assets/images/logo.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://leitariaflor.com/" />
+    <meta
+      property="twitter:title"
+      content="Premier Construction & Development Services | Expert Building Solutions"
+    />
+    <meta
+      property="twitter:description"
+      content="Leading construction company offering residential, commercial, and industrial building solutions. Specializing in sustainable development, renovation, and heritage preservation."
+    />
+    <meta property="twitter:image" content="assets/images/logo.png" />
+
+    <!-- Additional SEO Tags -->
+    <meta name="author" content="Your Company Name" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://leitariaflor.com/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.png" />
+
+    <!-- Fonts and Styles -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Kanit:wght@100;@200;@300;@400;500;600;700&family=Lato:wght@100;@200;@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@100;200;300;400;500;600;700&family=Lato:wght@100;200;300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
-
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              kanit: ["Kanit", "sans-serif"],
-              lato: ["Lato", "sans-serif"],
-            },
-            colors: {
-              brandBlue: "#00215B",
-              brandGold: "#C3921C",
-              brandGray: "#EBECEE",
-              brandBorder: "#D8D8D8",
-            },
-          },
-        },
-      };
-    </script>
-
-    <style>
-      body {
-        font-family: "Kanit", sans-serif;
-      }
-      /* Smooth background fade */
-      .hero-bg {
-        background-size: cover;
-        background-position: center;
-        transition: background-image 1s ease-in-out;
-      }
-      .half-bg {
-        background: linear-gradient(to right, #c3921c 40%, #00215b 40%);
-      }
-
-      @media screen and (max-width: 768px) {
-        .half-bg {
-          background: linear-gradient(to bottom, #c3921c 44%, #00215b 44%);
-        }
-      }
-      .image-overlay {
-        background: linear-gradient(
-          45deg,
-          rgba(59, 130, 246, 0.8),
-          rgba(37, 99, 235, 0.8)
-        );
-      }
-      .modal-backdrop {
-        backdrop-filter: blur(1px);
-        background-color: rgba(0, 0, 0, 0.8);
-      }
-    </style>
+    <link href="assets/css/custom-style.build.css" rel="stylesheet" />
   </head>
   <body class="font-lato text-black">
     <!-- Top Nav (Social Media Links) -->
@@ -174,7 +179,7 @@
         </p>
         <a
           href="#"
-          class="bg-brandGold hover:bg-yellow-600 text-white font-thin px-10 py-4 shadow-lg transition"
+          class="bg-brandGold hover:bg-yellow-600 text-white px-10 py-4 shadow-lg transition"
         >
           Learn more →
         </a>
@@ -661,7 +666,7 @@
                 <h2 class="text-xl text-brandBlue font-kanit font-semibold">
                   Proven Expertise
                 </h2>
-                <p class="font-thin text-sm">
+                <p class="font-medium text-sm">
                   Years of experience across residential, commercial, and
                   industrial projects.
                 </p>
@@ -679,7 +684,7 @@
                 <h2 class="text-xl text-brandBlue font-kanit font-semibold">
                   Quality Craftsmanship
                 </h2>
-                <p class="font-thin text-sm">
+                <p class="font-medium text-sm">
                   Precision, durability, and attention to detail in every
                   project
                 </p>
@@ -697,7 +702,7 @@
                 <h2 class="text-xl text-brandBlue font-kanit font-semibold">
                   On-Time Delivery
                 </h2>
-                <p class="font-thin text-sm">
+                <p class="font-medium text-sm">
                   Efficient planning and execution to meet deadlines.
                 </p>
               </div>
@@ -715,7 +720,7 @@
                   <h2 class="text-xl text-brandBlue font-kanit font-semibold">
                     Client-Centered Approach
                   </h2>
-                  <p class="font-thin text-sm">
+                  <p class="font-medium text-sm">
                     Transparent communication and customized solutions.
                   </p>
                 </div>
@@ -732,7 +737,7 @@
                   <h2 class="text-xl text-brandBlue font-kanit font-semibold">
                     Sustainable Practices
                   </h2>
-                  <p class="font-thin text-sm">
+                  <p class="font-medium text-sm">
                     Environmentally responsible methods and materials.
                   </p>
                 </div>
@@ -1148,7 +1153,7 @@
         </div>
       </div>
     </footer>
-    <script>
+    <!-- <script>
       document.addEventListener("DOMContentLoaded", () => {
         // Mobile menu toggle
         const menuBtn = document.getElementById("menu-btn");
@@ -1199,8 +1204,8 @@
         "copyright"
       ).innerHTML = `© LEITARIA FLOR DO TERREIRINHO All rights reserved Copyrights
         ${new Date().getFullYear()}`;
-    </script>
-    <script>
+    </script> -->
+    <!-- <script>
       // Modal functionality
       const modal = document.getElementById("imageModal");
       const modalImage = document.getElementById("modalImage");
@@ -1294,6 +1299,8 @@
           updateCarousel();
         }
       }
-    </script>
+    </script> -->
+
+    <script src="assets/js/script.js"></script>
   </body>
 </html>
